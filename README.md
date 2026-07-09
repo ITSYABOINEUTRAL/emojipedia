@@ -1,2 +1,2 @@
-# Emojipedia (Emoji Dictionary) with React.
-# Practiced and Used my knowledge on Mapping Data to Components by creating this Emojipedia React App from scratch.
+# V1 Emojipedia (Emoji Dictionary) with React.
+Practiced and used my knowledge on mapping data to components by creating this Emojipedia react app from scratch.
